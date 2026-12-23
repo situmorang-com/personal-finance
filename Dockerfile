@@ -1,4 +1,4 @@
-FROM node:22-slim AS build
+FROM node:22.24.0-slim AS build
 WORKDIR /app
 RUN apt-get update && apt-get install -y python3 make g++ && rm -rf /var/lib/apt/lists/*
 COPY package.json package-lock.json ./
@@ -11,7 +11,7 @@ RUN mkdir -p /app/data \
 	&& node_modules/.bin/tsx src/lib/server/db/migrate.ts \
 	&& npm run build
 
-FROM node:22-slim
+FROM node:22.24.0-slim
 WORKDIR /app
 RUN useradd -m appuser
 COPY --from=build /app/build build

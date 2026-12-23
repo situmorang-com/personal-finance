@@ -32,13 +32,13 @@
 		"vite": "^8.0.16"
 	},
 	"dependencies": {
-		"@auth/core": "^0.41.2",
-		"@auth/sveltekit": "^1.11.2",
+		"@auth/core": "^0.41.3",
+		"@auth/sveltekit": "^1.11.3",
 		"@fontsource-variable/inter": "^5.2.8",
 		"better-sqlite3": "^12.11.1",
 		"bits-ui": "^2.18.1",
 		"clsx": "^2.1.1",
-		"drizzle-orm": "^0.45.2",
+		"drizzle-orm": "^0.45.4",
 		"lucide-svelte": "^1.0.1",
 		"tailwind-merge": "^3.6.0",
 		"tailwind-variants": "^3.2.2",
